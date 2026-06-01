@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إيليت عقار | الفخامة والازدهار العقاري</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Cairo', sans-serif; background-color: #060a13; color: #f3f4f6; }
+        /* تأثير التوهج الأخضر المخصص */
+        .glow-effect:hover { box-shadow: 0 0 25px rgba(16, 185, 129, 0.5); }
+        .bg-blur { backdrop-filter: blur(12px); }
+        @keyframes pulse-slow { 0%, 100% { transform: scale(1); opacity: 0.15; } 50% { transform: scale(1.1); opacity: 0.3; } }
+        .animate-pulse-slow { animation: pulse-slow 8s infinite ease-in-out; }
+    </style>
+</head>
+<body class="overflow-x-hidden selection:bg-emerald-600 selection:text-white">
+
+    <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10 pointer-events-none">
+        <div class="absolute top-[-10%] left-[-10%] w-[500px] h-[500px] rounded-full bg-emerald-600/15 blur-[120px] animate-pulse-slow"></div>
+        <div class="absolute top-[60%] right-[-10%] w-[600px] h-[600px] rounded-full bg-teal-600/15 blur-[150px] animate-pulse-slow" style="animation-delay: 3s;"></div>
+    </div>
+
+    <nav class="fixed top-0 left-0 w-full z-50 bg-[#060a13]/80 bg-blur border-b border-gray-800 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-black tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400 flex items-center gap-2 transition transform hover:scale-105">
+                <i class="fa-solid font-bold fa-building-circle-check text-emerald-500"></i> إيليت عقار
+            </a>
+            <div class="hidden md:flex items-center space-x-8 space-x-reverse text-sm font-medium">
+                <a href="#home" class="hover:text-emerald-400 transition-colors duration-300">الرئيسية</a>
+                <a href="#properties" class="hover:text-emerald-400 transition-colors duration-300">العقارات المميزة</a>
+                <a href="#services" class="hover:text-emerald-400 transition-colors duration-300">خدماتنا</a>
+                <a href="#stats" class="hover:text-emerald-400 transition-colors duration-300">إحصائياتنا</a>
+                <a href="#contact" class="hover:text-emerald-400 transition-colors duration-300">اتصل بنا</a>
+            </div>
+            <button onclick="openModal('contactModal')" class="bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white px-5 py-2.5 rounded-xl font-bold shadow-lg shadow-emerald-600/30 transition-all duration-300 transform hover:-translate-y-1 glow-effect">
+                ابدأ الاستثمار <i class="fa-solid fa-arrow-left mr-2 text-xs"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-screen pt-32 flex items-center relative px-6">
+        <div class="container mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6 opacity-0 translate-y-10 transition-all duration-1000 ease-out transform" id="heroText">
+                <span class="bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest inline-block">
+                    مستقبل العقارات المستدامة بين يديك
+                </span>
+                <h1 class="text-4xl md:text-6xl font-black leading-tight">
+                    نصنع لك <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-400 to-green-400">مساحة الأحلام</span> الفاخرة التي تستحقها
+                </h1>
+                <p class="text-gray-400 text-lg max-w-xl">
+                    منصتنا توفر لك أرقى العقارات والفلل الذكية بأحدث التقنيات الهندسية والتصميمية البيئية في العالم. تصفح، استثمر، وعش نمط الحياة المزدهر.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#properties" class="bg-emerald-600 hover:bg-emerald-500 text-white px-8 py-4 rounded-xl font-bold shadow-xl shadow-emerald-600/20 transition-all transform hover:-translate-y-1 duration-300">
+                        استكشف العقارات
+                    </a>
+                    <a href="#services" class="bg-gray-900 hover:bg-gray-800 text-white border border-gray-800 px-8 py-4 rounded-xl font-bold transition-all transform hover:-translate-y-1 duration-300">
+                        اكتشف المزيد
+                    </a>
+                </div>
+            </div>
+            <div class="relative opacity-0 scale-95 transition-all duration-1000 ease-out transform" id="heroImage">
+                <div class="absolute inset-0 bg-gradient-to-tr from-emerald-600 to-teal-600 rounded-3xl rotate-3 scale-105 opacity-20 blur-lg"></div>
+                <div class="relative overflow-hidden rounded-3xl border border-gray-800 shadow-2xl transition transform hover:scale-[1.02] duration-500">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Luxury Villa" class="w-full h-[450px] object-cover">
+                    <div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-[#060a13] to-transparent">
+                        <div class="bg-[#060a13]/60 bg-blur p-4 rounded-xl border border-gray-700/50 flex justify-between items-center">
+                            <div>
+                                <p class="text-xs text-gray-400">فيلا ديلوكس الخضراء</p>
+                                <p class="text-sm font-bold text-emerald-400">العاصمة، مجمع النخيل</p>
+                            </div>
+                            <span class="text-lg font-black text-emerald-400">$2,400,000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="properties" class="py-32 container mx-auto px-6">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <h2 class="text-3xl md:text-5xl font-black mb-4">عقاراتنا الاستثنائية</h2>
+            <p class="text-gray-400">مجموعة منتقاة بعناية فائقة لتلائم أصحاب الذوق الرفيع والمستثمرين الطموحين.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-[#0d1527] border border-gray-800 rounded-2xl overflow-hidden hover:border-emerald-500/40 transition-all duration-300 group transform hover:-translate-y-2">
+                <div class="relative overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=600&q=80" alt="Villa" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
+                    <span class="absolute top-4 right-4 bg-emerald-600 text-xs font-bold px-3 py-1 rounded-md">للبيع</span>
+                </div>
+                <div class="p-6 space-y-4">
+                    <h3 class="text-xl font-bold group-hover:text-emerald-400 transition-colors">قصر الأفق المعلق</h3>
+                    <p class="text-gray-400 text-sm line-clamp-2">إطلالة بانورامية ساحرة على البحر مع مسبح زجاجي خاص ونظام ذكي بالكامل.</p>
+                    <div class="flex justify-between text-gray-500 text-xs border-y border-gray-800 py-3">
+                        <span><i class="fa-solid fa-bed text-emerald-400 ml-1"></i> 5 غرف</span>
+                        <span><i class="fa-solid fa-bath text-emerald-400 ml-1"></i> 4 حمام</span>
+                        <span><i class="fa-solid fa-maximize text-emerald-400 ml-1"></i> 450 م²</span>
+                    </div>
+                    <div class="flex justify-between items-center pt-2">
+                        <span class="text-xl font-black text-emerald-400">$3,150,000</span>
+                        <button onclick="openModal('propModal1')" class="bg-gray-800 hover:bg-emerald-600 text-white text-xs font-bold px-4 py-2 rounded-lg transition-colors">التفاصيل</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-[#0d1527] border border-gray-800 rounded-2xl overflow-hidden hover:border-emerald-500/40 transition-all duration-300 group transform hover:-translate-y-2">
+                <div class="relative overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80" alt="Villa" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
+                    <span class="absolute top-4 right-4 bg-teal-600 text-xs font-bold px-3 py-1 rounded-md">جديد</span>
+                </div>
+                <div class="p-6 space-y-4">
+                    <h3 class="text-xl font-bold group-hover:text-emerald-400 transition-colors">شقة المودرن الملكية</h3>
+                    <p class="text-gray-400 text-sm line-clamp-2">تصميم داخلي مستوحى من الطراز الأوروبي الحديث في قلب منطقة المال والأعمال.</p>
+                    <div class="flex justify-between text-gray-500 text-xs border-y border-gray-800 py-3">
+                        <span><i class="fa-solid fa-bed text-emerald-400 ml-1"></i> 3 غرف</span>
+                        <span><i class="fa-solid fa-bath text-emerald-400 ml-1"></i> 2 حمام</span>
+                        <span><i class="fa-solid fa-maximize text-emerald-400 ml-1"></i> 210 م²</span>
+                    </div>
+                    <div class="flex justify-between items-center pt-2">
+                        <span class="text-xl font-black text-emerald-400">$890,000</span>
+                        <button onclick="openModal('propModal2')" class="bg-gray-800 hover:bg-emerald-600 text-white text-xs font-bold px-4 py-2 rounded-lg transition-colors">التفاصيل</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-[#0d1527] border border-gray-800 rounded-2xl overflow-hidden hover:border-emerald-500/40 transition-all duration-300 group transform hover:-translate-y-2">
+                <div class="relative overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" alt="Villa" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
+                    <span class="absolute top-4 right-4 bg-green-600 text-xs font-bold px-3 py-1 rounded-md">استثمار</span>
+                </div>
+                <div class="p-6 space-y-4">
+                    <h3 class="text-xl font-bold group-hover:text-emerald-400 transition-colors">فيلا الواحة الخضراء</h3>
+                    <p class="text-gray-400 text-sm line-clamp-2">هدوء الطبيعة العذراء مدمج مع أعلى معايير الرفاهية والخصوصية للعائلات الكبيرة.</p>
+                    <div class="flex justify-between text-gray-500 text-xs border-y border-gray-800 py-3">
+                        <span><i class="fa-solid fa-bed text-emerald-400 ml-1"></i> 6 غرف</span>
+                        <span><i class="fa-solid fa-bath text-emerald-400 ml-1"></i> 6 حمام</span>
+                        <span><i class="fa-solid fa-maximize text-emerald-400 ml-1"></i> 600 m²</span>
+                    </div>
+                    <div class="flex justify-between items-center pt-2">
+                        <span class="text-xl font-black text-emerald-400">$1,850,000</span>
+                        <button onclick="openModal('propModal3')" class="bg-gray-800 hover:bg-emerald-600 text-white text-xs font-bold px-4 py-2 rounded-lg transition-colors">التفاصيل</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-[#09101e] border-y border-gray-800 relative">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-emerald-500 font-bold uppercase tracking-widest text-xs">منظومة احترافية متكاملة</span>
+                    <h2 class="text-3xl md:text-5xl font-black mt-2 mb-6">لماذا تختار "إيليت عقار" لإدارة استثمارك؟</h2>
+                    <p class="text-gray-400 mb-8">نحن لا نبيع عقارات فحسب، نحن نبني شراكات استثمارية مستدامة تضمن لك أعلى العوائد المادية وأرقى أساليب الحياة اليومية المبتكرة.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex gap-4 p-4 rounded-xl hover:bg-gray-800/40 transition">
+                            <div class="w-12 h-12 bg-emerald-500/10 border border-emerald-500/30 rounded-xl flex items-center justify-center text-emerald-400 text-xl shrink-0"><i class="fa-solid fa-shield-halved"></i></div>
+                            <div>
+                                <h4 class="text-lg font-bold">أمان وضمان قانوني 100%</h4>
+                                <p class="text-gray-400 text-sm">كل المعاملات والعقود تخضع لأدق الفحوصات القانونية لضمان حقوقك كاملاً.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 p-4 rounded-xl hover:bg-gray-800/40 transition">
+                            <div class="w-12 h-12 bg-teal-500/10 border border-teal-500/30 rounded-xl flex items-center justify-center text-teal-400 text-xl shrink-0"><i class="fa-solid fa-chart-line"></i></div>
+                            <div>
+                                <h4 class="text-lg font-bold">تحليلات ذكاء اصطناعي للسوق</h4>
+                                <p class="text-gray-400 text-sm">نعتمد على التكنولوجيا لتقديم تقارير دقيقة حول توقعات أسعار العقار مستقبلاً.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-[#0d1527] p-8 rounded-2xl border border-gray-800 text-center transform hover:scale-105 transition duration-300">
+                        <i class="fa-solid fa-handshake text-4xl text-emerald-400 mb-4"></i>
+                        <h3 class="font-bold text-lg">استشارات مجانية</h3>
+                        <p class="text-xs text-gray-500 mt-2">فريقنا متاح 24 ساعة للإجابة على استفساراتك.</p>
+                    </div>
+                    <div class="bg-[#0d1527] p-8 rounded-2xl border border-gray-800 text-center transform hover:scale-105 transition duration-300 mt-6">
+                        <i class="fa-solid fa-key text-4xl text-teal-400 mb-4"></i>
+                        <h3 class="font-bold text-lg">تسليم فوري</h3>
+                        <p class="text-xs text-gray-500 mt-2">تسليم المفاتيح والوثائق في فترات قياسية.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="py-20 container mx-auto px-6 text-center">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 bg-gradient-to-r from-emerald-950/20 to-teal-950/20 border border-gray-800 rounded-3xl p-10 bg-blur">
+            <div>
+                <h3 class="text-4xl md:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">+1,200</h3>
+                <p class="text-gray-400 text-sm mt-2">عقار تم بيعه</p>
+            </div>
+            <div>
+                <h3 class="text-4xl md:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">$450M</h3>
+                <p class="text-gray-400 text-sm mt-2">حجم الاستثمارات</p>
+            </div>
+            <div>
+                <h3 class="text-4xl md:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">99.4%</h3>
+                <p class="text-gray-400 text-sm mt-2">رضا العملاء</p>
+            </div>
+            <div>
+                <h3 class="text-4xl md:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">+15</h3>
+                <p class="text-gray-400 text-sm mt-2">جوائز تميز عالمية</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 container mx-auto px-6 max-w-4xl">
+        <div class="bg-[#0d1527] border border-gray-800 rounded-3xl p-8 md:p-12 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-emerald-500/10 rounded-full blur-2xl"></div>
+            <div class="text-center mb-8 relative">
+                <h2 class="text-3xl font-black">جاهز للبدء برحلتك الفاخرة؟</h2>
+                <p class="text-gray-400 text-sm mt-2">اترك لنا بريدك الإلكتروني، وسيتواصل معك مستشارنا العقاري المالي خلال دقائق معدودة.</p>
+            </div>
+            <form onsubmit="handleContactSubmit(event)" class="space-y-4 max-w-xl mx-auto relative">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <input type="text" placeholder="الاسم الكامل" required class="w-full bg-[#060a13] border border-gray-800 focus:border-emerald-500 text-white rounded-xl px-4 py-3 text-sm transition outline-none">
+                    <input type="email" placeholder="البريد الإلكتروني" required class="w-full bg-[#060a13] border border-gray-800 focus:border-emerald-500 text-white rounded-xl px-4 py-3 text-sm transition outline-none">
+                </div>
+                <textarea rows="4" placeholder="أخبرنا عن مواصفات العقار الذي تحلم به..." class="w-full bg-[#060a13] border border-gray-800 focus:border-emerald-500 text-white rounded-xl px-4 py-3 text-sm transition outline-none"></textarea>
+                <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 rounded-xl shadow-lg transition-all transform hover:scale-[1.01]">إرسال الطلب الآن</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="border-t border-gray-900 py-8 text-center text-sm text-gray-500">
+        <p>© 2026 إيليت عقار. جميع الحقوق محفوظة. تم التطوير بذكاء وفخامة خضراء.</p>
+    </footer>
+
+    <div id="propModal1" class="fixed inset-0 bg-black/85 bg-blur z-50 hidden opacity-0 transition-opacity duration-300 flex items-center justify-center p-4">
+        <div class="bg-[#0d1527] border border-gray-800 rounded-3xl max-w-lg w-full p-6 relative transform scale-95 transition-transform duration-300 space-y-4">
+            <button onclick="closeModal('propModal1')" class="absolute top-4 right-4 text-gray-400 hover:text-white"><i class="fa-solid fa-xmark text-xl"></i></button>
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover rounded-xl">
+            <h3 class="text-2xl font-bold text-emerald-400">قصر الأفق المعلق</h3>
+            <p class="text-gray-300 text-sm">هذا العقار مجهز بالكامل بأثاث صديق للبيئة، مساحة الأرض الإجمالية 1200 متر مربع، ويحتوي على ألواح طاقة شمسية تغطي استهلاك القصر بالكامل ونظام ري ذكي للحدائق.</p>
+            <div class="flex justify-end pt-2"><button onclick="closeModal('propModal1')" class="bg-emerald-600 text-white px-4 py-2 rounded-lg font-bold text-xs">إغلاق النافذة</button></div>
+        </div>
+    </div>
+    
+    <div id="propModal2" class="fixed inset-0 bg-black/85 bg-blur z-50 hidden opacity-0 transition-opacity duration-300 flex items-center justify-center p-4">
+        <div class="bg-[#0d1527] border border-gray-800 rounded-3xl max-w-lg w-full p-6 relative transform scale-95 transition-transform duration-300 space-y-4">
+            <button onclick="closeModal('propModal2')" class="absolute top-4 right-4 text-gray-400 hover:text-white"><i class="fa-solid fa-xmark text-xl"></i></button>
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover rounded-xl">
+            <h3 class="text-2xl font-bold text-emerald-400">شقة المودرن الملكية</h3>
+            <p class="text-gray-300 text-sm">شقة ذكية متكاملة في البرج الأخضر المستدام. تتميز بإطلالة ساحرة على الساحات الخضراء، زجاج مزدوج عازل للحرارة والضوضاء، وأنظمة تنقية هواء متطورة في كل غرفة.</p>
+            <div class="flex justify-end pt-2"><button onclick="closeModal('propModal2')" class="bg-emerald-600 text-white px-4 py-2 rounded-lg font-bold text-xs">إغلاق النافذة</button></div>
+        </div>
+    </div>
+
+    <div id="propModal3" class="fixed inset-0 bg-black/85 bg-blur z-50 hidden opacity-0 transition-opacity duration-300 flex items-center justify-center p-4">
+        <div class="bg-[#0d1527] border border-gray-800 rounded-3xl max-w-lg w-full p-6 relative transform scale-95 transition-transform duration-300 space-y-4">
+            <button onclick="closeModal('propModal3')" class="absolute top-4 right-4 text-gray-400 hover:text-white"><i class="fa-solid fa-xmark text-xl"></i></button>
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover rounded-xl">
+            <h3 class="text-2xl font-bold text-emerald-400">فيلا الواحة الخضراء</h3>
+            <p class="text-gray-300 text-sm">واحة حقيقية من الهدوء والرفاهية العائلية محاطة بأشجار طبيعية شاسعة. تصميم الفيلا يعتمد على الإضاءة الطبيعية لتقليل استهلاك الطاقة مع توفير خصوصية تامة وعزل كامل.</p>
+            <div class="flex justify-end pt-2"><button onclick="closeModal('propModal3')" class="bg-emerald-600 text-white px-4 py-2 rounded-lg font-bold text-xs">إغلاق النافذة</button></div>
+        </div>
+    </div>
+
+    <div id="contactModal" class="fixed inset-0 bg-black/85 bg-blur z-50 hidden opacity-0 transition-opacity duration-300 flex items-center justify-center p-4">
+        <div class="bg-[#0d1527] border border-gray-800 rounded-3xl max-w-md w-full p-6 relative transform scale-95 transition-transform duration-300 space-y-4 text-center">
+            <button onclick="closeModal('contactModal')" class="absolute top-4 right-4 text-gray-400 hover:text-white"><i class="fa-solid fa-xmark text-xl"></i></button>
+            <div class="w-16 h-16 bg-emerald-500/20 text-emerald-400 text-3xl flex items-center justify-center rounded-full mx-auto"><i class="fa-solid fa-leaf"></i></div>
+            <h3 class="text-xl font-bold">بوابتك للاستثمار العقاري الأخضر</h3>
+            <p class="text-gray-400 text-sm">مرحباً بك! لقد قمت بفتح بوابة المستثمرين الفاخرة. هنا يمكنك إدخال بيانات محفظتك الاستثمارية لنقوم بفلترة العقارات المناسبة لك تماماً.</p>
+            <input type="text" placeholder="رأس المال المستهدف التقريبي" class="w-full bg-[#060a13] border border-gray-800 focus:border-emerald-500 text-white rounded-xl px-4 py-3 text-sm transition outline-none">
+            <button onclick="closeModal('contactModal')" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-2.5 rounded-xl text-sm transition">تأكيد وبدء التحليل</button>
+        </div>
+    </div>
+
+
+    <script>
+        // أنميشن ظهور عناصر الهيرو بشكل تدريجي ناعم
+        window.addEventListener('DOMContentLoaded', () => {
+            const text = document.getElementById('heroText');
+            const img = document.getElementById('heroImage');
+            
+            setTimeout(() => {
+                text.classList.remove('opacity-0', 'translate-y-10');
+                text.classList.add('opacity-100', 'translate-y-0');
+            }, 200);
+
+            setTimeout(() => {
+                img.classList.remove('opacity-0', 'scale-95');
+                img.classList.add('opacity-100', 'scale-100');
+            }, 500);
+        });
+
+        // فتح النوافذ المنبثقة (Modals)
+        function openModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modal.querySelector('.transform').classList.remove('scale-95');
+                modal.querySelector('.transform').classList.add('scale-100');
+            }, 10);
+        }
+
+        // إغلاق النوافذ المنبثقة
+        function closeModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.add('opacity-0');
+            modal.querySelector('.transform').classList.remove('scale-100');
+            modal.querySelector('.transform').classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        // إرسال النموذج التفاعلي
+        function handleContactSubmit(event) {
+            event.preventDefault();
+            alert('🟢 رائع! تم إرسال طلبك بنجاح وكود الـ JavaScript يعمل بسلاسة تامة.');
+            event.target.reset();
+        }
+
+        // تعديل مظهر الهيدر عند النزول
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2', 'bg-[#060a13]/95');
+                nav.classList.remove('py-4', 'bg-[#060a13]/80');
+            } else {
+                nav.classList.add('py-4', 'bg-[#060a13]/80');
+                nav.classList.remove('py-2', 'bg-[#060a13]/95');
+            }
+        });
+    </script>
+</body>
+</html>
